@@ -343,31 +343,22 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 .seg button:hover{color:var(--text)}
 .seg button[aria-pressed="true"]{background:var(--accent);color:#04202a}
 .seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.cvw{position:relative}
-.cvw .btn .i{width:16px;height:16px;transition:transform .2s}
-.cvw .btn[aria-expanded="true"] .i{transform:rotate(180deg)}
-.cvmenu{position:absolute;top:calc(100% + 8px);left:0;z-index:30;min-width:360px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 22px 44px -22px rgba(0,0,0,.65)}
-.cvmenu[hidden]{display:none}
-.cvi{display:flex;align-items:stretch;gap:6px;border-radius:10px}
-.cvi+.cvi{margin-top:4px}
-.cvo{flex:1;display:flex;flex-direction:column;gap:2px;padding:11px 14px;border-radius:10px;text-decoration:none;color:var(--text);transition:background .2s}
-.cvo strong{font-size:.95rem}
-.cvs{font:500 .72rem var(--fm);color:var(--muted)}
-.cvd{display:grid;place-items:center;width:44px;border-radius:10px;color:var(--accent);text-decoration:none;border:1px solid var(--line);transition:background .2s,border-color .2s}
-.cvo:hover,.cvo:focus-visible{background:var(--accent-soft);outline:none}
-.cvd:hover,.cvd:focus-visible{background:var(--accent-soft);border-color:var(--accent);outline:none}
-.cvi.rec .cvo strong::after{content:"Recommended";margin-left:8px;font:600 .62rem var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 7px;vertical-align:2px}
-.cvi.off{opacity:.55;pointer-events:none}
-.cvi.off .cvs::after{content:" · not uploaded yet"}
-@media (max-width:900px){.cvmenu{min-width:min(340px,86vw)}}
+
+.logo{width:44px;height:44px;border-radius:13px}
+.logo>span{position:relative;z-index:0}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:inherit;z-index:1}
+.logo::after{z-index:2}
+
+.btn.ico{padding:11px 13px}
+.btn.off{opacity:.5;pointer-events:none}
 </style>
-<script>var pfa=["images/photo.jpeg","images/photo.png","images/photo.webp","images/photo.JPG","images/photo.PNG"];function fb(im){var b=document.createElement("b");b.textContent=(im.alt||"?").slice(0,2);im.replaceWith(b)}function pf(im){var n=pfa.shift();if(n){im.src=n}else{im.remove()}}</script>
+<script>var pfa=["images/photo.jpeg","images/photo.png","images/photo.webp","images/photo.JPG","images/photo.PNG"];function fb(im){var b=document.createElement("b");b.textContent=(im.alt||"?").slice(0,2);im.replaceWith(b)}function pf(im){var i=+(im.dataset.i||0);if(i<pfa.length){im.dataset.i=i+1;im.src=pfa[i]}else{im.remove()}}</script>
 <script src="media.js"></script>
 </head>
 <body>
 <header class="top">
   <div class="bar">
-    <a class="brand" href="#about"><span class="logo">MD</span><span class="nm">Madushika Dilshari<small id="bs">DevOps-minded developer</small></span></a>
+    <a class="brand" href="#about"><span class="logo"><span>MD</span><img src="images/photo.jpg" alt="" onerror="pf(this)"></span><span class="nm">Madushika Dilshari<small id="bs">DevOps-minded developer</small></span></a>
     <nav id="nav" aria-label="Sections">
       <a href="#about"><svg class="i" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> About</a>
       <a href="#projects"><svg class="i" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Projects</a>
@@ -393,7 +384,8 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
   <p class="typed" aria-live="off">I’m <b id="t"></b><span class="caret"></span></p>
   <div class="cta">
     <a class="btn p" href="#projects">View projects<svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
-    <div class="cvw"><button class="btn" id="cvbtn" type="button" aria-haspopup="true" aria-expanded="false">View my CV <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><div class="cvmenu" id="cvmenu" hidden><div class="cvi" data-f="Dilshari-CV-DevOps.pdf" data-role="devops"><a class="cvo" href="Dilshari-CV-DevOps.pdf" target="_blank" rel="noopener"><strong>DevOps engineer CV</strong><span class="cvs">PDF · DevOps internship focus</span></a><a class="cvd" href="Dilshari-CV-DevOps.pdf" download aria-label="Download DevOps engineer CV" title="Download"><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></a></div><div class="cvi" data-f="Dilshari-CV-FullStack.pdf" data-role="fs"><a class="cvo" href="Dilshari-CV-FullStack.pdf" target="_blank" rel="noopener"><strong>Full-stack developer CV</strong><span class="cvs">PDF · Full-stack development focus</span></a><a class="cvd" href="Dilshari-CV-FullStack.pdf" download aria-label="Download Full-stack developer CV" title="Download"><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></a></div></div></div>
+    <a class="btn" id="cvbtn" href="Dilshari-CV-DevOps.pdf" target="_blank" rel="noopener">View my CV <svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    <a class="btn ico" id="cvdl" href="Dilshari-CV-DevOps.pdf" download aria-label="Download my CV" title="Download my CV"><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></a>
   </div>
   <div class="pipe" aria-hidden="true">
     <svg viewBox="0 0 520 86">
@@ -417,7 +409,7 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
   <h3 class="sec">Projects</h3>
   <div class="grid">
     <article class="card proj wide">
-      <div class="shot" data-media="" data-slug="medi-link" data-alt="Medi-Link"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></div><span class="st"><i class="sd"></i>Ongoing</span></div>
+      <div class="shot" data-media="images/MediLink/Screen%20Recording%202026-09-12%20224844.mp4" data-slug="medi-link" data-alt="Medi-Link"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></div><span class="st"><i class="sd"></i>Ongoing</span></div>
       <div class="body">
       <h4>Medi-Link, telehealth platform</h4>
       <div class="sub">Team project · Full-stack developer · Ongoing</div>
@@ -427,11 +419,12 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
         <li>Resolved a credential exposure by rotating secrets and writing a database cleanup script.</li>
         <li>Containerized the frontend and backend with multi-stage Dockerfiles and Docker Compose for a one-command local setup.</li>
       </ul>
+      <a class="gh" href="https://github.com/buddhimabg/Medi-Link" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
       <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB Atlas</span><span class="tag">Gemini AI</span><span class="tag">Docker</span></div>
       </div>
     </article>
     <article class="card proj">
-      <div class="shot" data-media="" data-slug="swiftdrop" data-alt="SwiftDrop"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div><span class="st"><i class="sd"></i>Ongoing</span></div>
+      <div class="shot" data-media="images/2.png" data-slug="swiftdrop" data-alt="SwiftDrop"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div><span class="st"><i class="sd"></i>Ongoing</span></div>
       <div class="body">
       <h4>SwiftDrop</h4>
       <div class="sub">Team of ten · Group leader · Ongoing</div>
@@ -441,7 +434,7 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
       </div>
     </article>
     <article class="card proj">
-      <div class="shot" data-media="" data-slug="city-explorer" data-alt="City Explorer"><div class="ph"><svg class="i" viewBox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg></div><span class="st">3D game</span></div>
+      <div class="shot" data-media="images/City%20Explore/Screen%20Recording%202026-06-13%20110717.mp4" data-slug="city-explorer" data-alt="City Explorer"><div class="ph"><svg class="i" viewBox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg></div><span class="st">3D game</span></div>
       <div class="body">
       <h4>City Explorer</h4>
       <div class="sub">Team of five · 2026</div>
@@ -451,7 +444,7 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
       </div>
     </article>
     <article class="card proj">
-      <div class="shot" data-media="" data-slug="student-management" data-alt="Student Management System"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><span class="st">Web app</span></div>
+      <div class="shot" data-media="images/Student%20management%20system/1789053818403.jpg,images/Student%20management%20system/1789053820559.jpg,images/Student%20management%20system/1789053820473.jpg" data-slug="student-management" data-alt="Student Management System"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><span class="st">Web app</span></div>
       <div class="body">
       <h4>Student Management System</h4>
       <div class="sub">Web application</div>
@@ -460,7 +453,7 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
       </div>
     </article>
     <article class="card proj">
-      <div class="shot" data-media="" data-slug="sarasavi-library" data-alt="Sarasavi Library System"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></div><span class="st">Desktop app</span></div>
+      <div class="shot" data-media="images/Library%20management%20system/Screen%20Recording%202026-09-12%20122215.mp4" data-slug="sarasavi-library" data-alt="Sarasavi Library System"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></div><span class="st">Desktop app</span></div>
       <div class="body">
       <h4>Sarasavi Library System</h4>
       <div class="sub">Individual project · IMBS Green Campus</div>
@@ -591,6 +584,7 @@ function probeOne(u){
  var p=IMGX.test(u)?ldi(u).then(function(r){return r&&{u:r,v:0}}):VIDX.test(u)?ldv(u).then(function(r){return r&&{u:r,v:1}}):ldi(u).then(function(r){return r?{u:r,v:0}:ldv(u).then(function(q){return q&&{u:q,v:1}})});
  return p.then(function(x){if(!x)console.warn('Portfolio: could not load media file:',u);return x})}
 function probeAll(l){return Promise.all(l.map(probeOne)).then(function(a){return a.filter(Boolean)})}
+if(!window.PORTFOLIO_MEDIA)console.warn('Portfolio: media.js did not load (missing file or a typo inside it). Using the paths built into index.html instead.');
 document.querySelectorAll('.shot[data-slug]').forEach(function(box){
  var cfg=(window.PORTFOLIO_MEDIA||{})[box.dataset.slug];var man=(Array.isArray(cfg)?cfg:(box.dataset.media||'').split(',')).map(function(x){return String(x).trim()}).filter(Boolean);
  (man.length?probeAll(man):findShots(box.dataset.slug)).then(function(items){
@@ -651,9 +645,16 @@ if(cf){cf.addEventListener('submit',function(e){e.preventDefault();
  document.querySelectorAll('.crow[data-cert]').forEach(function(r){var c=C[r.dataset.cert]||{},box=r.querySelector('.cact');if(!box)return;
   if(c.image){(/\.[a-z0-9]{3,4}$/i.test(c.image)?ldi(c.image):firstOf(c.image).then(function(x){return x&&x.u})).then(function(ok){if(!ok){console.warn('Portfolio: certificate image not found:',c.image);return}
    var b=document.createElement('button');b.type='button';b.className='btn p';b.textContent='View certificate';b.addEventListener('click',function(){openLb(ok)});box.insertBefore(b,box.firstChild)})}
-  if(c.url){var a=document.createElement('a');a.className='btn';a.href=c.url;a.target='_blank';a.rel='noopener';a.innerHTML='Verify credential '+X;box.appendChild(a)}
+  if(c.url){var a=document.createElement('a');a.className='btn';a.href=c.url;a.target='_blank';a.rel='noopener';a.innerHTML=(c.label||'Verify credential')+' '+X;box.appendChild(a)}
   if(c.id){var i=document.createElement('span');i.className='cid';i.textContent='Credential ID: '+c.id;box.appendChild(i)}
  })})();
+var CVC=window.PORTFOLIO_CV||{};
+var CVD={devops:'Dilshari-CV-DevOps.pdf',fs:'Dilshari-CV-FullStack.pdf'};
+var CVN={devops:'Madushika-Dilshari-DevOps-CV.pdf',fs:'Madushika-Dilshari-SE-CV.pdf'};
+var cvb=document.getElementById('cvbtn'),cvl=document.getElementById('cvdl');
+function setCV(k){var f=CVC[k]||CVD[k];cvb.href=f;cvl.href=f;cvl.setAttribute('download',CVN[k]);
+ cvb.classList.remove('off');cvl.classList.remove('off');
+ if(/^https?:/.test(location.protocol)){fetch(f,{method:'HEAD'}).then(function(r){if(!r.ok){cvb.classList.add('off');cvl.classList.add('off')}}).catch(function(){})}}
 var ROLES={
  devops:{bs:'DevOps-minded developer',rl:'Information Technology undergraduate at the University of Moratuwa, building towards DevOps.',
   hp:'I’m seeking a DevOps internship. I containerize applications with Docker and I’m learning Kubernetes, CI/CD with Azure Pipelines and Terraform. I understand the software I ship because I build it too, full-stack, with React, Node.js and Spring Boot.',
@@ -668,23 +669,12 @@ function setRole(k,fromUser){var R=ROLES[k];if(!R)return;role=k;
  document.getElementById('bs').textContent=R.bs;document.getElementById('rl').textContent=R.rl;document.getElementById('hp').textContent=R.hp;document.getElementById('avt').textContent=R.avail;
  lines=R.typed;li=0;ci=0;del=false;if(still)el.textContent=lines[0];
  document.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k?'true':'false')});
- document.querySelectorAll('.cvi').forEach(function(c){c.classList.toggle('rec',c.dataset.role===R.cv)});
- var menu=document.getElementById('cvmenu');var rec=menu.querySelector('.cvi.rec');if(rec&&menu.firstElementChild!==rec)menu.insertBefore(rec,menu.firstElementChild);
+ setCV(R.cv);
  if(fromUser&&window.techGo)window.techGo(R.tech);
  try{localStorage.setItem('pf-role',k)}catch(e){}}
 document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){setRole(b.dataset.r,true)})});
 var saved=null;try{saved=localStorage.getItem('pf-role')}catch(e){}
 setRole(saved&&ROLES[saved]?saved:'devops',false);
-var cvb=document.getElementById('cvbtn'),cvm=document.getElementById('cvmenu');
-function cvClose(){cvm.hidden=true;cvb.setAttribute('aria-expanded','false')}
-cvb.addEventListener('click',function(e){e.stopPropagation();var o=cvm.hidden;cvm.hidden=!o;cvb.setAttribute('aria-expanded',o?'true':'false')});
-document.addEventListener('click',function(e){if(!cvm.hidden&&!cvm.contains(e.target))cvClose()});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!cvm.hidden){cvClose();cvb.focus()}});
-var CVC=window.PORTFOLIO_CV||{};
-document.querySelectorAll('.cvi').forEach(function(c){var f=CVC[c.dataset.role];if(!f)return;c.dataset.f=f;
- c.querySelectorAll('a').forEach(function(a){a.href=f});
- c.querySelector('.cvd').setAttribute('download',c.dataset.role==='devops'?'Madushika-Dilshari-DevOps-CV.pdf':'Madushika-Dilshari-SE-CV.pdf')});
-if(/^https?:/.test(location.protocol)){document.querySelectorAll('.cvi[data-f]').forEach(function(a){fetch(a.dataset.f,{method:'HEAD'}).then(function(r){if(!r.ok)a.classList.add('off')}).catch(function(){})})}
 })();
 </script>
 <dialog id="lb" aria-label="Certificate preview"><img alt="Certificate"></dialog>

@@ -24,15 +24,16 @@ window.PORTFOLIO_MEDIA = {
 // Certificates. For each one you can set:
 //   image: the certificate picture (you can leave off .png/.jpg and the page finds it) (shown in a popup when someone clicks "View certificate")
 //   url:   the public link where anyone can verify it (shown as "Verify credential")
+//   label: optional button text for the link (default: Verify credential)
 //   id:    optional credential ID text (leave '' to hide it)
 // Leave a value as '' to hide that button.
 window.PORTFOLIO_CERTS = {
-  'devops-containers': { image: 'images/certifications/1790364549643', url: '', id: '' },
-  'docker':            { image: 'images/certifications/1790196189601', url: '', id: '' },
-  'aws':               { image: 'images/certifications/aws', url: '', id: '' },
-  'kodekloud-git':     { image: 'images/certifications/kodekloud-course-completion-certificate', url: '', id: '' },
-  'microsoft':         { image: '', url: 'https://learn.microsoft.com/en-gb/users/madushikadilshari-0376/', id: '' },
-  'deno-ai':           { image: 'images/certifications/1790412374595', url: '', id: '' }
+  'devops-containers': { image: 'images/certifications/1790364549643', url: 'https://www.linkedin.com/learning/certificates/54cd8204784db35b206b40188a5f86b1cd2c5f11048cca179d65839821ecd281', id: '' },
+  'docker':            { image: 'images/certifications/1790196189601', url: 'https://www.linkedin.com/learning/certificates/3f803f2c53cc4ecd416944cc5bd102321add1765dba2a17e229daa6d8df14044', id: '' },
+  'aws':               { image: 'images/certifications/aws', url: 'https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7', label: 'View course', id: '' },
+  'kodekloud-git':     { image: 'images/certifications/kodekloud-course-completion-certificate', url: 'https://engineer.kodekloud.com/certificate-verification/d78f3e92-0a78-4d86-a02d-0bd8362ead32', id: '' },
+  'microsoft':         { image: '', url: 'https://learn.microsoft.com/en-gb/users/madushikadilshari-0376/', label: 'View my profile', id: '' },
+  'deno-ai':           { image: 'images/certifications/1790412374595', url: 'https://www.linkedin.com/learning/certificates/b22d64233f7855149260597324b4f13dfedd0945f637c349815480d9aa5ac8d6', id: '' }
 };
 
 // CV files (shown in the "View my CV" menu). Use "/" and write spaces as %20.
