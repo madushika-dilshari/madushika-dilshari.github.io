@@ -3,24 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Madushika Dilshari | Full-Stack Developer</title>
+<title>Madushika Dilshari | DevOps-minded Developer</title>
+<meta name="description" content="Madushika Dilshari, IT undergraduate at the University of Moratuwa seeking a DevOps internship. Docker, GitHub Actions, Kubernetes and CI/CD, backed by full-stack projects.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--bg:#f6f7f9;--panel:#0f1b2d;--panel-text:#e8edf5;--panel-muted:#93a1b8;--text:#172033;--muted:#5b667a;--accent:#2f5bea;--accent-soft:#e8eeff;--line:#dde2ea;--surface:#fff;--ok:#16a34a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b121e;--panel:#070d16;--text:#e6ebf3;--muted:#98a4b8;--accent:#7b9bff;--accent-soft:#18243b;--line:#223047;--surface:#111b2b;--ok:#4ade80;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0b121e;--panel:#070d16;--text:#e6ebf3;--muted:#98a4b8;--accent:#7b9bff;--accent-soft:#18243b;--line:#223047;--surface:#111b2b;--ok:#4ade80;color-scheme:dark}
+:root{--bg:#f6f7f9;--text:#172033;--muted:#5b667a;--accent:#2f5bea;--accent-soft:#e8eeff;--line:#dde2ea;--surface:#fff;--ok:#16a34a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b121e;--text:#e6ebf3;--muted:#98a4b8;--accent:#7b9bff;--accent-soft:#18243b;--line:#223047;--surface:#111b2b;--ok:#4ade80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b121e;--text:#e6ebf3;--muted:#98a4b8;--accent:#7b9bff;--accent-soft:#18243b;--line:#223047;--surface:#111b2b;--ok:#4ade80;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;font-size:16px}
 svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.shot{margin:-24px -24px 20px;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--line);border-radius:16px 16px 0 0;background:var(--accent-soft)}
-.card.wide .shot{aspect-ratio:21/9}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
-.card:hover .shot img{transform:scale(1.03)}
-.ach{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.ach .card{padding:20px}
-.ach .card h4{font-size:1.02rem}
-.ach .card p{margin:0}
 .pill{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--muted)}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 var(--ok);animation:ping 2s infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent)}80%,100%{box-shadow:0 0 0 9px transparent}}
@@ -41,16 +34,11 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke
 @keyframes lit{0%,12%{stroke:var(--accent);fill:var(--accent-soft)}20%,100%{stroke:var(--line);fill:var(--bg)}}
 .pipe text{fill:var(--muted);font-size:12px;font-weight:600;font-family:inherit;text-anchor:middle}
 .pulse{fill:var(--accent)}
-section{margin-bottom:68px;scroll-margin-top:24px}
+section{margin-bottom:68px;scroll-margin-top:90px}
 h3.sec{font-size:1.5rem;margin:0 0 22px;font-weight:800;letter-spacing:-.01em}
 p{margin:0 0 14px;color:var(--muted);max-width:64ch}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .25s,border-color .25s,box-shadow .25s;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 16px 32px -18px var(--accent)}
-.card.wide{grid-column:1/-1}
-.ic{width:42px;height:42px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:16px;transition:background .25s,color .25s}
-.ic .i{width:22px;height:22px}
-.card:hover .ic{background:var(--accent);color:#fff}
 .card h4{margin:0 0 4px;font-size:1.15rem;font-weight:700}
 .sub{font-size:.85rem;color:var(--muted);font-weight:600;margin-bottom:12px}
 .card p{font-size:.95rem}
@@ -60,23 +48,14 @@ p{margin:0 0 14px;color:var(--muted);max-width:64ch}
 .tag{font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
 .gh{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:700;font-size:.9rem;text-decoration:none;margin:2px 0 14px}
 .gh:hover{text-decoration:underline}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
-.sk{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.sk h4{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:1rem;color:var(--text)}
-.sk h4 .i{color:var(--accent)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-size:.85rem;font-weight:600;padding:4px 12px;border-radius:8px;border:1px solid var(--line);color:var(--muted);transition:color .2s,border-color .2s,background .2s}
 .chip:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
-.tl{position:relative;padding-left:28px;border-left:2px solid var(--line);margin-left:6px}
-.tl .it{position:relative;margin-bottom:26px}
-.tl .it::before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.tl strong{display:block;font-weight:700}
-.tl span{color:var(--muted);font-size:.92rem}
 footer{color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);padding-top:22px}
 footer a{color:var(--accent);font-weight:700}
 body{position:relative}
 body::before{content:"";position:absolute;inset:0 0 auto 0;height:560px;background:radial-gradient(circle,var(--line) 1px,transparent 1.5px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);opacity:.8;z-index:0;pointer-events:none}
-header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:0;z-index:50}
 .bar{max-width:1120px;margin:0 auto;padding:12px 32px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:800;letter-spacing:-.01em}
 .logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--accent),#7b5cf0);color:#fff;display:grid;place-items:center;font-size:.95rem}
@@ -84,15 +63,12 @@ nav{display:flex;gap:6px}
 nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.93rem;padding:8px 12px;border-radius:9px;transition:color .2s,background .2s}
 nav a:hover,nav a:focus-visible{color:var(--text);background:var(--accent-soft);outline:none}
 nav a.on{color:var(--accent);background:var(--accent-soft)}
-.right{display:flex;gap:8px}
 .ib{width:38px;height:38px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;color:var(--muted);background:var(--surface);cursor:pointer;text-decoration:none;transition:color .2s,border-color .2s,transform .2s}
 .ib:hover,.ib:focus-visible{color:var(--accent);border-color:var(--accent);transform:translateY(-2px);outline:none}
 main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:56px 32px 80px}
-.hero{display:grid;grid-template-columns:1fr 290px;gap:56px;align-items:center;padding:16px 0 72px}
+.hero{display:grid;grid-template-columns:1fr 290px;gap:56px;align-items:center;padding:16px 0 72px;scroll-margin-top:90px}
 .photo{position:relative;overflow:hidden;width:290px;height:340px;border-radius:30px;background:linear-gradient(135deg,var(--accent),#7b5cf0);color:#fff;display:grid;place-items:center;font-weight:800;font-size:4rem;box-shadow:0 28px 50px -26px var(--accent)}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
-section{scroll-margin-top:90px}
-.hero{scroll-margin-top:90px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.pulse{display:none}}
 
 .pw{position:relative;width:290px;height:360px}
@@ -105,94 +81,38 @@ section{scroll-margin-top:90px}
 .f1{left:-34px;bottom:46px}
 .f2{right:-18px;top:44px;animation-delay:-2.5s}
 @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-@media (max-width:900px){
-.bar{flex-wrap:wrap;padding:12px 20px;gap:10px 14px}
-.nm{display:none}
-nav{order:3;width:100%;overflow-x:auto;gap:18px;-webkit-overflow-scrolling:touch}
-nav a{padding:6px 0;white-space:nowrap}
-main{padding:28px 20px 60px}
-.hero{grid-template-columns:1fr;gap:28px;padding-top:8px}
-.pw{order:-1;width:150px;height:185px}
-.pw::before{inset:8px -8px -8px 8px;border-radius:75px 75px 20px 20px}
-.photo{border-radius:75px 75px 20px 20px;font-size:2.4rem}
-.fc{display:none}
-.grid,.ach{grid-template-columns:1fr}
-}
 
+/* Projects: 3 cards per row, each preview is one fixed 16:9 box */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
 .proj{padding:0;overflow:hidden}
-.proj .shot{position:relative;margin:0;border-radius:0}
-.proj .shot img{position:absolute;inset:0}
-.proj .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
-.proj.wide{display:grid;grid-template-columns:5fr 6fr}
-.proj.wide .shot{aspect-ratio:auto;min-height:290px;border-bottom:0;border-right:1px solid var(--line)}
-.proj.wide .body{padding:30px}
+.proj .shot{position:relative;flex:none;aspect-ratio:16/9;margin:0;overflow:hidden;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#0b0f16}
+.proj .shot>img.sl,.proj .shot>video.sl{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;transition:opacity .9s ease}
+.proj .shot>img.sl{object-fit:cover;object-position:top center}
+.proj .shot>video.sl{object-fit:cover;background:#0b0f16}
+.proj .shot>img.sl.on,.proj .shot>video.sl.on{opacity:1}
+.proj .body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.proj .body h4{font-size:1.1rem}
+.proj .body p,.proj .body ul{font-size:.9rem}
+.proj .body p{max-width:none}
+.proj .tags{margin-top:auto;padding-top:10px}
 .ph{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 78% 18%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 58%),radial-gradient(circle,var(--line) 1px,transparent 1.5px) 0 0/16px 16px,var(--accent-soft)}
 .ph .i{width:56px;height:56px;stroke-width:1.4;color:var(--accent);transition:transform .4s}
 .proj:hover .ph .i{transform:scale(1.12) rotate(-4deg)}
-.st{position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:7px;font-size:.75rem;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--text)}
+.st{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:7px;font-size:.75rem;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--text)}
 .sd{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:ping 2s infinite}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1}
 .rv.in:not(:hover){transform:none}
-@media (max-width:900px){
-.proj.wide{grid-template-columns:1fr}
-.proj.wide .shot{min-height:0;aspect-ratio:16/9;border-right:0;border-bottom:1px solid var(--line)}
-.proj.wide .body{padding:22px 24px 24px}
-}
-
-.shot img.sl{opacity:0;transition:opacity .9s ease,transform .5s}
-.shot img.sl.on{opacity:1}
-.dots{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:7px;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--surface) 78%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:3}
+.dots{position:absolute;top:12px;right:12px;display:flex;gap:7px;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--surface) 78%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:3}
 .dots button{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:var(--muted);opacity:.55;cursor:pointer;transition:width .3s,opacity .3s,background .3s}
 .dots button.on{width:22px;background:var(--accent);opacity:1}
 .dots button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-.grid{grid-template-columns:1fr;gap:22px}
-.proj{display:grid;grid-template-columns:5fr 6fr}
-.proj .shot{aspect-ratio:auto;min-height:300px;border-bottom:0;border-right:1px solid var(--line)}
-.proj .body{padding:30px 32px;justify-content:center}
-.proj .body p{max-width:none}
-.proj .tags{margin-top:8px}
-.proj:nth-child(even) .shot{order:2;border-right:0;border-left:1px solid var(--line)}
-@media (max-width:900px){
-.proj{grid-template-columns:1fr}
-.proj .shot{min-height:0;aspect-ratio:16/9;border-right:0;border-bottom:1px solid var(--line)}
-.proj:nth-child(even) .shot{order:0;border-left:0}
-.proj .body{padding:22px 24px 24px}
-}
-
-.shot video.sl{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0b0f16;opacity:0;transition:opacity .9s ease}
-.shot video.sl.on{opacity:1}
-.dots{top:12px;right:12px;left:auto;bottom:auto;transform:none}
-
 .sub2{margin:30px 0 14px;font-size:.95rem;color:var(--muted);font-weight:700}
-.ach3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.ach3 .card{padding:20px}
-.ach3 .card h4{font-size:1.02rem}
-.ach3 .card p{margin:0 0 10px}
-@media (max-width:900px){.ach3{grid-template-columns:1fr}}
-
-.ach3{grid-template-columns:repeat(2,1fr)}
-.ms{padding:24px;margin-top:16px}
-.ms-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
-.ms-head .ic{margin:0}
-.ms-head h4{margin:0}
-.ms-head .sub{margin:2px 0 0}
-.ms-head .btn{margin-left:auto}
-.ms-trophies{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
-.tr{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
-.tr .i{color:var(--accent);margin-top:2px}
-.tr strong{display:block;font-size:.95rem;line-height:1.4}
-.tr span{font-size:.82rem;color:var(--muted)}
-.ms h5{margin:0 0 10px;font-size:.85rem;color:var(--muted);font-weight:700}
-a.chip{text-decoration:none;color:var(--accent);border-color:var(--accent)}
-@media (max-width:900px){.ach3,.ms-trophies{grid-template-columns:1fr}.ms-head .btn{margin-left:0}}
-
 .mgroups{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}
-.mg h5{margin:0 0 10px}
+.mg h5{margin:0 0 10px;font-size:.85rem;color:var(--muted);font-weight:700}
 .more{margin:18px 0 0;font-size:.9rem}
 .more a{color:var(--accent);font-weight:700}
-@media (max-width:900px){.mgroups{grid-template-columns:1fr}}
 
 dialog#lb{border:0;padding:0;background:transparent;width:min(92vw,820px);max-width:none;overflow:visible;cursor:zoom-out}
 dialog#lb::backdrop{background:rgba(5,9,16,.75)}
@@ -205,20 +125,24 @@ dialog#lb img{width:100%;height:auto;display:block;border-radius:12px;background
 .sec{font-size:clamp(1.8rem,3.4vw,2.4rem);margin-bottom:22px}
 .eyebrow{font:600 .74rem/1 var(--fm);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
 .mono{font:600 .78rem var(--fm)}.muted{color:var(--muted)}
-header.top{background:transparent;border:0;-webkit-backdrop-filter:none;backdrop-filter:none;top:10px}
+header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient(to bottom,var(--bg) 72%,transparent)}
 .bar{display:grid;grid-template-columns:auto 1fr auto;gap:16px;padding:8px 32px}
-.logo{position:relative;background:linear-gradient(135deg,var(--accent),#38bdf8);color:#04202a}
-.logo::after{content:"";position:absolute;right:-3px;bottom:-3px;width:11px;height:11px;border-radius:50%;background:#22c55e;border:2px solid var(--bg)}
-.nm{display:flex;flex-direction:column;line-height:1.15;font-size:.95rem}
+.logo{position:relative;flex:none;width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,var(--accent),#38bdf8);color:#04202a}
+.logo>span{position:relative;z-index:0}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:inherit;z-index:1}
+.logo::after{content:"";position:absolute;right:-3px;bottom:-3px;z-index:2;width:11px;height:11px;border-radius:50%;background:#22c55e;border:2px solid var(--bg)}
+.nm{display:flex;flex-direction:column;line-height:1.15;font-size:.95rem;white-space:nowrap}
 .nm small{font:500 .68rem var(--fm);color:var(--muted);letter-spacing:.02em;margin-top:2px}
 nav{justify-self:center;background:color-mix(in srgb,var(--surface) 82%,transparent);border:1px solid var(--line);border-radius:999px;padding:5px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 nav a{display:flex;align-items:center;gap:7px;border-radius:999px;font:600 .8rem var(--fm);padding:9px 13px}
 nav a .i{width:15px;height:15px}
 .cta-nav{display:flex;gap:10px;align-items:center}
-.lc{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:9px 16px;font:600 .8rem var(--fm);text-decoration:none;transition:background .2s,color .2s}
+.lc{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:9px 16px;font:600 .8rem var(--fm);text-decoration:none;transition:background .2s,color .2s}
 .lc .i{width:15px;height:15px}
 .lc:hover,.lc:focus-visible{background:var(--accent);color:var(--bg);outline:none}
 .btn.p{color:#04202a}
+.btn.ico{padding:11px 13px}
+.btn.off{opacity:.5;pointer-events:none}
 .hero h2{font-size:clamp(2.6rem,6.4vw,4.4rem);line-height:1.04;margin:22px 0 14px}
 .hero h2 em{font-style:normal;color:var(--accent)}
 .roleln{font-size:1.2rem;color:var(--text);max-width:32em;margin:0 0 12px;font-weight:600}
@@ -226,18 +150,6 @@ nav a .i{width:15px;height:15px}
 .tab{font:600 .78rem var(--fm);padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;transition:color .2s,border-color .2s,background .2s}
 .tab:hover,.tab:focus-visible{color:var(--text);border-color:var(--accent);outline:none}
 .tab[aria-selected="true"]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
-.panel{display:none;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px 28px;text-align:center}
-.panel.on{display:block;animation:pin .4s ease}
-@keyframes pin{from{opacity:0;transform:translateY(8px)}}
-.panel h4{font:600 1.7rem var(--fd);margin:0 0 6px}
-.panel .mono{color:var(--accent);letter-spacing:.06em}
-.hexes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:28px 0 20px}
-.hx{position:relative;width:132px;height:118px;display:grid;place-items:center;text-align:center;font-weight:700;font-size:.8rem;background:var(--line);clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);transition:transform .25s}
-.hx::before{content:"";position:absolute;inset:2px;background:var(--bg);clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);transition:background .25s}
-.hx span{position:relative;padding:0 20px;line-height:1.25}
-.hx:hover{transform:translateY(-4px) scale(1.05)}
-.hx:hover::before{background:var(--accent-soft)}
-.panel .d{margin:0 auto;max-width:54ch}
 .etl{position:relative;padding-left:36px}
 .etl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--accent),var(--line))}
 .ei{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:18px}
@@ -250,6 +162,9 @@ nav a .i{width:15px;height:15px}
 .org{color:var(--accent);font:600 .85rem var(--fm);margin-bottom:10px}
 .ei p{margin:0}
 .mod-l{font:600 .7rem var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.ei .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.ei .chip{display:flex;align-items:center;gap:9px;background:var(--bg);border-radius:12px;padding:10px 14px;color:var(--text);font-weight:600}
+.ei .chip::before{content:"\2713";color:var(--accent);font-weight:800}
 .crow{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-bottom:14px;transition:border-color .25s}
 .crow:hover,.crow[open]{border-color:var(--accent)}
 .crow summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer}
@@ -269,30 +184,13 @@ nav a .i{width:15px;height:15px}
 .soc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
 .soc a{display:block;text-decoration:none;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;transition:border-color .25s,transform .25s;overflow-wrap:anywhere}
 .soc a:hover,.soc a:focus-visible{border-color:var(--accent);transform:translateY(-3px);outline:none}
+.soc .mono.muted{font-size:.66rem;font-weight:500}
 form label{display:block;font:600 .7rem var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
 form input,form textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--text);font:inherit;resize:vertical}
 form input:focus,form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font:500 .8rem var(--fm);color:var(--muted);border-top:1px solid var(--line);padding-top:22px;margin-top:20px}
 .fl{display:flex;flex-wrap:wrap;gap:16px;background:none;border:0;padding:0;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none}
 .fl a{padding:0;border-radius:0;font:500 .8rem var(--fm)}
-@media (max-width:900px){
-.bar{grid-template-columns:1fr auto;padding:8px 16px}
-.nm small{display:none}
-.nm{display:flex}
-nav{grid-column:1/-1;order:3;justify-self:stretch;overflow-x:auto;border-radius:16px;gap:2px}
-nav a{white-space:nowrap}
-.lc{display:none}
-.cgrid,.soc{grid-template-columns:1fr}
-.crow summary{flex-wrap:wrap}
-.hx{width:112px;height:100px}
-}
-
-.logo{flex:none}
-.nm,.lc{white-space:nowrap}
-
-header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient(to bottom,var(--bg) 72%,transparent)}
-
-.soc .mono.muted{font-size:.66rem;font-weight:500}
 
 .sec-d{margin:-8px 0 22px}
 .cwrap{position:relative;padding-bottom:36px}
@@ -307,9 +205,12 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 .cslide[data-o="1"]{z-index:2;transform:translateX(64%) scale(.84) rotateY(-16deg);opacity:.38;filter:blur(1.2px)}
 .cslide[data-o="x"]{z-index:1;opacity:0;pointer-events:none;transform:scale(.7)}
 .hexes{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 16px;margin:26px 0 22px}
+.hx{position:relative;display:grid;place-items:center;text-align:center;width:92px;height:82px;background:var(--line);clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);transition:transform .25s}
+.hx::before{content:"";position:absolute;inset:2px;background:var(--bg);clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);transition:background .25s}
+.hx:hover{transform:translateY(-4px) scale(1.05)}
+.hx:hover::before{background:var(--accent-soft)}
 .tt{display:flex;flex-direction:column;align-items:center;gap:9px;width:104px}
 .tt span{font:600 .72rem/1.25 var(--fm);color:var(--muted);text-align:center}
-.hx{width:92px;height:82px}
 .hx img,.hx .i,.hx b{position:relative}
 .hx img{width:40px;height:40px}
 .hx .i{width:34px;height:34px;color:var(--accent);stroke-width:1.6}
@@ -323,7 +224,46 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 .cdots button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hx img.inv{filter:invert(1)}}
 :root[data-theme="dark"] .hx img.inv{filter:invert(1)}
+
+.cact{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.cact:empty{display:none}
+.cid{font:500 .78rem var(--fm);color:var(--muted)}
+
+.tag.xtra{display:none}.tags.open .tag.xtra{display:inline-block}
+button.tag{border:1px solid var(--accent);cursor:pointer;font-family:inherit}
+.gh2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.gbox{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px}
+.gbox h4{margin:0 0 14px;font:600 .8rem var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.gst{display:flex;justify-content:space-between;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);color:var(--muted);font:500 .9rem var(--fm)}
+.gst:last-child{border:0}.gst b{color:var(--text);font:700 1.3rem var(--fd)}
+.lrow{margin-bottom:14px}.lrow div{display:flex;justify-content:space-between;font:600 .8rem var(--fm);margin-bottom:6px;color:var(--text)}
+.lbar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.lbar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.heat{margin-top:20px;text-align:center}.heat img{max-width:100%;height:auto;border-radius:12px;background:#fff;padding:10px}
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lc2{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;transition:border-color .25s,transform .25s}
+.lc2:hover{border-color:var(--accent);transform:translateY(-3px)}
+.lc2 h4{font:600 1.25rem var(--fd);margin:0}.lc2 .org{margin:2px 0 0}
+.lc2 hr{border:0;border-top:1px solid var(--line);margin:16px 0}
+.pos{font:600 .7rem var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.lc2 ul{margin:0;padding:0}
+.lc2 li{list-style:none;display:flex;gap:10px;align-items:flex-start;margin-bottom:8px;font-weight:600;color:var(--text)}
+.lc2 li .i{color:var(--accent);margin-top:3px}
+
+@media (max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){
+.bar{grid-template-columns:1fr auto;padding:8px 16px}
+.nm small{display:none}
+nav{grid-column:1/-1;order:3;justify-self:stretch;overflow-x:auto;border-radius:16px;gap:2px;-webkit-overflow-scrolling:touch}
+nav a{white-space:nowrap}
+.lc{display:none}
+main{padding:28px 20px 60px}
+.hero{grid-template-columns:1fr;gap:28px;padding-top:8px}
+.pw{order:-1;width:150px;height:185px}
+.pw::before{inset:8px -8px -8px 8px;border-radius:75px 75px 20px 20px}
+.photo{border-radius:75px 75px 20px 20px;font-size:2.4rem}
+.fc{display:none}
+.mgroups,.gh2,.lg,.cgrid,.soc{grid-template-columns:1fr}
+.crow summary{flex-wrap:wrap}
 .cslide{width:90%}
 .cslide[data-o="-1"],.cslide[data-o="1"]{opacity:0;pointer-events:none}
 .cnav{top:auto;bottom:0;width:40px;height:40px}
@@ -332,25 +272,7 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 .tt{width:92px}
 .hx{width:84px;height:75px}
 }
-
-.cact{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
-.cact:empty{display:none}
-.cid{font:500 .78rem var(--fm);color:var(--muted)}
-
-.seg{display:inline-flex;align-items:center;gap:4px;margin:18px 0 0;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface);flex-wrap:wrap}
-.segl{font:600 .7rem var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 10px 0 12px}
-.seg button{font:600 .78rem var(--fm);padding:8px 14px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
-.seg button:hover{color:var(--text)}
-.seg button[aria-pressed="true"]{background:var(--accent);color:#04202a}
-.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-
-.logo{width:44px;height:44px;border-radius:13px}
-.logo>span{position:relative;z-index:0}
-.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:inherit;z-index:1}
-.logo::after{z-index:2}
-
-.btn.ico{padding:11px 13px}
-.btn.off{opacity:.5;pointer-events:none}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
 </style>
 <script>var pfa=["images/photo.jpeg","images/photo.png","images/photo.webp","images/photo.JPG","images/photo.PNG"];function fb(im){var b=document.createElement("b");b.textContent=(im.alt||"?").slice(0,2);im.replaceWith(b)}function pf(im){var i=+(im.dataset.i||0);if(i<pfa.length){im.dataset.i=i+1;im.src=pfa[i]}else{im.remove()}}</script>
 <script src="media.js"></script>
@@ -358,7 +280,7 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 <body>
 <header class="top">
   <div class="bar">
-    <a class="brand" href="#about"><span class="logo"><span>MD</span><img src="images/WhatsApp Image 2026-11-16 at 19.27.21.jpeg" alt="Madushika Dilshari" onerror="pf(this)"></span><span class="nm">Madushika Dilshari<small id="bs">DevOps-minded developer</small></span></a>
+    <a class="brand" href="#about"><span class="logo"><span>MD</span><img src="images/WhatsApp Image 2026-11-16 at 19.27.21.jpeg" alt="Madushika Dilshari" onerror="pf(this)"></span><span class="nm">Madushika Dilshari<small>DevOps-minded developer</small></span></a>
     <nav id="nav" aria-label="Sections">
       <a href="#about"><svg class="i" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> About</a>
       <a href="#projects"><svg class="i" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Projects</a>
@@ -378,14 +300,13 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 <div class="hero" id="about">
   <div class="hero-text">
   <span class="pill"><span class="dot"></span>Currently building Medi-Link and SwiftDrop</span>
-  <div class="seg" role="group" aria-label="Choose how to view this portfolio"><span class="segl">View as</span><button type="button" data-r="devops" aria-pressed="true">DevOps engineer</button><button type="button" data-r="fs" aria-pressed="false">Full-stack developer</button></div>
-  <h2>Hi, I’m <em>Dilshari</em></h2>
-    <p class="roleln" id="rl">Information Technology undergraduate at the University of Moratuwa, building towards DevOps.</p>
+  <h2>Hi, I’m <em>Madushika</em></h2>
+  <p class="roleln">Information Technology undergraduate at the University of Moratuwa, building towards DevOps.</p>
   <p class="typed" aria-live="off">I’m <b id="t"></b><span class="caret"></span></p>
   <div class="cta">
     <a class="btn p" href="#projects">View projects<svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
     <a class="btn" id="cvbtn" href="Dilshari-CV-DevOps.pdf" target="_blank" rel="noopener">View my CV <svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
-    <a class="btn ico" id="cvdl" href="Dilshari-CV-DevOps.pdf" download aria-label="Download my CV" title="Download my CV"><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></a>
+    <a class="btn ico" id="cvdl" href="Dilshari-CV-DevOps.pdf" download="Madushika-Dilshari-DevOps-CV.pdf" aria-label="Download my CV" title="Download my CV"><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></a>
   </div>
   <div class="pipe" aria-hidden="true">
     <svg viewBox="0 0 520 86">
@@ -395,12 +316,12 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
       <text x="40" y="68">Code</text><text x="187" y="68">Build</text><text x="333" y="68">Test</text><text x="480" y="68">Deploy</text>
     </svg>
   </div>
-  <p style="margin-top:34px" id="hp">I’m seeking a DevOps internship. I build full-stack applications with React, Node.js and Spring Boot, containerize them with Docker, and I’m growing my skills in CI/CD, Kubernetes and Infrastructure as Code.</p>
+  <p style="margin-top:34px">I’m seeking a DevOps internship. I containerize applications with Docker, run GitHub Actions on every pull request, and I’m learning Kubernetes, Azure Pipelines and Terraform. I understand the software I ship because I build it too, full-stack, with React, Node.js and Spring Boot.</p>
   </div>
   <div class="pw">
     <div class="photo"><span>MD</span><img src="images/WhatsApp Image 2026-11-16 at 19.27.21.jpeg" alt="Madushika Dilshari" onerror="pf(this)"></div>
     <span class="fc f1"><svg class="i" viewBox="0 0 24 24"><path d="m22 10-10-5L2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>University of Moratuwa</span>
-    <span class="fc f2"><svg class="i" viewBox="0 0 24 24"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>SwiftDrop </span>
+    <span class="fc f2"><svg class="i" viewBox="0 0 24 24"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>SwiftDrop</span>
   </div>
 </div>
 
@@ -408,38 +329,72 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
   <div class="eyebrow">Featured work</div>
   <h3 class="sec">Projects</h3>
   <div class="grid">
-    <article class="card proj wide">
+    <article class="card proj">
       <div class="shot" data-media="images/MediLink/Screen%20Recording%202026-09-12%20224844.mp4" data-slug="medi-link" data-alt="Medi-Link"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></div><span class="st"><i class="sd"></i>Ongoing</span></div>
       <div class="body">
       <h4>Medi-Link, telehealth platform</h4>
       <div class="sub">Team project · Full-stack developer · Ongoing</div>
       <ul>
         <li>Built the chatbot and video-call prescription modules.</li>
-        <li>Developed an AI-powered journal feature using Gemini AI, secured with JWT authentication.</li>
-        <li>Resolved a credential exposure by rotating secrets and writing a database cleanup script.</li>
-        <li>Containerized the frontend and backend with multi-stage Dockerfiles and Docker Compose for a one-command local setup.</li>
+        <li>Added a Gemini AI journal feature secured with JWT.</li>
+        <li>Fixed a credential exposure and containerized the app with Docker Compose.</li>
       </ul>
       <a class="gh" href="https://github.com/buddhimabg/Medi-Link" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
       <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB Atlas</span><span class="tag">Gemini AI</span><span class="tag">Docker</span></div>
       </div>
     </article>
     <article class="card proj">
-      <div class="shot" data-media="images/2.png" data-slug="swiftdrop" data-alt="SwiftDrop"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div><span class="st"><i class="sd"></i>Ongoing</span></div>
+      <div class="shot" data-media="images/2.png,images/swiftdrop-architecture.svg,images/swiftdrop-ci.svg" data-slug="swiftdrop" data-alt="SwiftDrop"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div><span class="st">Web app</span></div>
       <div class="body">
       <h4>SwiftDrop</h4>
-      <div class="sub">Team of ten · Group leader · Ongoing</div>
-      <p>An enterprise parcel delivery and courier platform for customers, couriers and administrators. I lead the team and build the authentication and security module (JWT, Google OAuth 2.0, role-based access control) and the live parcel tracking module.</p>
-      <a class="gh" href="https://github.com/Swiftdrop23"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
-      <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">Kubernetes</span></div>
+      <div class="sub">Team of ten · Group leader · 2026</div>
+      <ul>
+        <li>Led a team of ten; GitHub Actions ran 455 tests on every pull request and blocked merges on failures.</li>
+        <li>Built JWT auth with rotating refresh tokens, Google OAuth 2.0 and role-based access.</li>
+        <li>Built live parcel tracking over Server-Sent Events and deployed it with Docker, managed PostgreSQL and Flyway.</li>
+      </ul>
+      <a class="gh" href="https://github.com/Swiftdrop23" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
+      <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Spring Boot</span><span class="tag">Java</span><span class="tag">PostgreSQL</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span></div>
+      </div>
+    </article>
+    <article class="card proj">
+      <div class="shot" data-media="images/Inquiry%20Management%20System/Screen%20Recording%202026-12-12%20145620.mp4,images/Inquiry%20Management%20System/inquiry-management-2.png,images/Inquiry%20Management%20System/inquiry-management-1.png" data-slug="inquiry-management" data-alt="Inquiry Management System"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><span class="st">Web app</span></div>
+      <div class="body">
+      <h4>Inquiry Management System</h4>
+      <div class="sub">Individual project · Full-stack developer · 2026</div>
+      <ul>
+        <li>Built a full-stack app to record, search and track customer inquiries.</li>
+        <li>Enforced role-based access in the API, with optimistic locking against stale updates.</li>
+        <li>Wrote backend and frontend tests.</li>
+      </ul>
+      <a class="gh" href="https://github.com/madushikadilshari0121/inquiry-management-system" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
+      <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Jest</span></div>
+      </div>
+    </article>
+    <article class="card proj">
+      <div class="shot" data-media="images/QuizBattle/quizbattle-2.png,images/QuizBattle/quizbattle-3.png,images/QuizBattle/quizbattle-1.png,images/QuizBattle/quizbattle-4.png" data-slug="quizbattle" data-alt="QuizBattle 2.0"><div class="ph"><svg class="i" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div><span class="st">Desktop app</span></div>
+      <div class="body">
+      <h4>QuizBattle 2.0, Multiplayer LAN Quiz</h4>
+      <div class="sub">Team of five · UDP discovery developer · 2026</div>
+      <ul>
+        <li>Built UDP LAN discovery, so players find the quiz server by broadcast instead of typing its IP address.</li>
+        <li>Server replies from its own thread; the client scans every network interface and finds the server in about 4 ms.</li>
+        <li>Wrote 5 JUnit tests and ran multi-client testing; all 135 team tests pass.</li>
+      </ul>
+      <a class="gh" href="https://github.com/Sathurjanv23/QuizBattle" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
+      <div class="tags"><span class="tag">Java</span><span class="tag">Java NIO</span><span class="tag">JavaFX</span><span class="tag">UDP/TCP Sockets</span><span class="tag">Maven</span><span class="tag">JUnit 5</span></div>
       </div>
     </article>
     <article class="card proj">
       <div class="shot" data-media="images/City%20Explore/Screen%20Recording%202026-06-13%20110717.mp4" data-slug="city-explorer" data-alt="City Explorer"><div class="ph"><svg class="i" viewBox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg></div><span class="st">3D game</span></div>
       <div class="body">
       <h4>City Explorer</h4>
-      <div class="sub">Team of five · 2026</div>
-      <p>A 3D city-exploration driving game. I designed and implemented the Beach and Riverside zone.</p>
-      <a class="gh" href="https://github.com/madushikadilshari0121/3D-City-Explorer"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
+      <div class="sub">Team of five · CodeNova · 2026</div>
+      <ul>
+        <li>Designed and implemented the Beach and Riverside zone (Location 5) of a 3D city-exploration driving game.</li>
+        <li>Built in C++ and OpenGL with a team of five (Group 33, CodeNova).</li>
+      </ul>
+      <a class="gh" href="https://github.com/madushikadilshari0121/3D-City-Explorer" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>View on GitHub</a>
       <div class="tags"><span class="tag">C++</span><span class="tag">OpenGL</span></div>
       </div>
     </article>
@@ -447,9 +402,13 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
       <div class="shot" data-media="images/Student%20management%20system/1789053818403.jpg,images/Student%20management%20system/1789053820559.jpg,images/Student%20management%20system/1789053820473.jpg" data-slug="student-management" data-alt="Student Management System"><div class="ph"><svg class="i" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><span class="st">Web app</span></div>
       <div class="body">
       <h4>Student Management System</h4>
-      <div class="sub">Web application</div>
-      <p>An admin app with session authentication, full CRUD, prepared SQL statements, bcrypt-hashed passwords and validated input.</p>
-      <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">bcrypt</span></div>
+      <div class="sub">Web Application Development Project · IMBS Green Campus</div>
+      <ul>
+        <li>Admin login with session authentication, plus register, search, update and delete for student records.</li>
+        <li>Used prepared SQL statements, bcrypt-hashed passwords and validated input.</li>
+        <li>Built with HTML, CSS, PHP and MySQL on WampServer.</li>
+      </ul>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">bcrypt</span></div>
       </div>
     </article>
     <article class="card proj">
@@ -467,14 +426,74 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 <section id="skills">
   <div class="eyebrow">Technical stack and tools</div>
   <h3 class="sec">My tech stack</h3>
-  <p class="sec-d">Explore my DevOps tools, cloud platforms, languages, frameworks and databases.</p>
-  <div class="tabs" role="tablist"><button class="tab" data-c="0" aria-selected="true">DevOps and containers</button><button class="tab" data-c="1" aria-selected="false">CI/CD and IaC</button><button class="tab" data-c="2" aria-selected="false">Cloud</button><button class="tab" data-c="3" aria-selected="false">Languages</button><button class="tab" data-c="4" aria-selected="false">Web development</button><button class="tab" data-c="5" aria-selected="false">Databases</button></div>
+  <p class="sec-d">Explore my DevOps tools, cloud platforms, languages, frameworks, databases and testing tools.</p>
+  <div class="tabs" role="tablist"><button class="tab" data-c="0" aria-selected="true">DevOps and containers</button><button class="tab" data-c="1" aria-selected="false">CI/CD and IaC</button><button class="tab" data-c="2" aria-selected="false">Cloud</button><button class="tab" data-c="3" aria-selected="false">Languages</button><button class="tab" data-c="4" aria-selected="false">Web development</button><button class="tab" data-c="5" aria-selected="false">Databases</button><button class="tab" data-c="6" aria-selected="false">Testing and more</button></div>
   <div class="cwrap">
-    <div class="cstage" id="cstage" tabindex="0" aria-label="Tech stack carousel. Use the left and right arrow keys to browse."><div class="cslide" data-t="DevOps and containers" role="group" aria-label="DevOps and containers"><h4>DevOps and containers</h4><div class="mono">Containers and version control</div><div class="hexes"><div class="tt"><div class="hx" title="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" loading="lazy" onerror="fb(this)"></div><span>Docker</span></div><div class="tt"><div class="hx" title="Kubernetes"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" loading="lazy" onerror="fb(this)"></div><span>Kubernetes</span></div><div class="tt"><div class="hx" title="Linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" alt="Linux" loading="lazy" onerror="fb(this)"></div><span>Linux</span></div><div class="tt"><div class="hx" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" loading="lazy" onerror="fb(this)"></div><span>Git</span></div><div class="tt"><div class="hx" title="GitHub"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" loading="lazy" class="inv" onerror="fb(this)"></div><span>GitHub</span></div></div><p class="d">Containerizing applications with Docker, with Kubernetes as the deployment target for SwiftDrop.</p></div><div class="cslide" data-t="CI/CD and IaC" role="group" aria-label="CI/CD and IaC"><h4>CI/CD and IaC</h4><div class="mono">Pipelines and infrastructure</div><div class="hexes"><div class="tt"><div class="hx" title="CI/CD pipelines"><svg class="i" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></div><span>CI/CD pipelines</span></div><div class="tt"><div class="hx" title="Azure Pipelines"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azuredevops/azuredevops-original.svg" alt="Azure Pipelines" loading="lazy" onerror="fb(this)"></div><span>Azure Pipelines</span></div><div class="tt"><div class="hx" title="Terraform"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/terraform/terraform-original.svg" alt="Terraform" loading="lazy" onerror="fb(this)"></div><span>Terraform</span></div></div><p class="d">Learning continuous delivery with Azure Pipelines and infrastructure as code with Terraform.</p></div><div class="cslide" data-t="Cloud" role="group" aria-label="Cloud"><h4>Cloud</h4><div class="mono">Cloud platforms</div><div class="hexes"><div class="tt"><div class="hx" title="AWS"><svg class="i" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div><span>AWS</span></div><div class="tt"><div class="hx" title="Microsoft Azure"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" alt="Microsoft Azure" loading="lazy" onerror="fb(this)"></div><span>Microsoft Azure</span></div></div><p class="d">Cloud fundamentals through AWS and Microsoft Learn training.</p></div><div class="cslide" data-t="Languages" role="group" aria-label="Languages"><h4>Languages</h4><div class="mono">Programming and querying</div><div class="hexes"><div class="tt"><div class="hx" title="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy" onerror="fb(this)"></div><span>JavaScript</span></div><div class="tt"><div class="hx" title="TypeScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" loading="lazy" onerror="fb(this)"></div><span>TypeScript</span></div><div class="tt"><div class="hx" title="Java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Java" loading="lazy" onerror="fb(this)"></div><span>Java</span></div><div class="tt"><div class="hx" title="C#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" loading="lazy" onerror="fb(this)"></div><span>C#</span></div><div class="tt"><div class="hx" title="SQL"><svg class="i" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div><span>SQL</span></div></div><p class="d">The languages I use across web, desktop and backend projects.</p></div><div class="cslide" data-t="Web development" role="group" aria-label="Web development"><h4>Web development</h4><div class="mono">Full-stack web</div><div class="hexes"><div class="tt"><div class="hx" title="React"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" loading="lazy" onerror="fb(this)"></div><span>React</span></div><div class="tt"><div class="hx" title="Node.js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy" onerror="fb(this)"></div><span>Node.js</span></div><div class="tt"><div class="hx" title="Spring Boot"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="Spring Boot" loading="lazy" onerror="fb(this)"></div><span>Spring Boot</span></div><div class="tt"><div class="hx" title="REST APIs"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><span>REST APIs</span></div><div class="tt"><div class="hx" title="JWT authentication"><svg class="i" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div><span>JWT authentication</span></div></div><p class="d">Full-stack applications with a React frontend and Node.js or Spring Boot backends, secured with JWT.</p></div><div class="cslide" data-t="Databases" role="group" aria-label="Databases"><h4>Databases</h4><div class="mono">Data storage</div><div class="hexes"><div class="tt"><div class="hx" title="MongoDB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" loading="lazy" onerror="fb(this)"></div><span>MongoDB</span></div><div class="tt"><div class="hx" title="MySQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy" onerror="fb(this)"></div><span>MySQL</span></div><div class="tt"><div class="hx" title="PostgreSQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy" onerror="fb(this)"></div><span>PostgreSQL</span></div><div class="tt"><div class="hx" title="SQL Server"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" loading="lazy" onerror="fb(this)"></div><span>SQL Server</span></div></div><p class="d">Document and relational databases used across my projects.</p></div></div>
+    <div class="cstage" id="cstage" tabindex="0" aria-label="Tech stack carousel. Use the left and right arrow keys to browse.">
+      <div class="cslide" data-t="DevOps and containers" role="group" aria-label="DevOps and containers"><h4>DevOps and containers</h4><div class="mono">Containers and version control</div><div class="hexes">
+        <div class="tt"><div class="hx" title="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" loading="lazy" onerror="fb(this)"></div><span>Docker</span></div>
+        <div class="tt"><div class="hx" title="Docker Compose"><svg class="i" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div><span>Docker Compose</span></div>
+        <div class="tt"><div class="hx" title="Kubernetes"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" loading="lazy" onerror="fb(this)"></div><span>Kubernetes</span></div>
+        <div class="tt"><div class="hx" title="Linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" alt="Linux" loading="lazy" onerror="fb(this)"></div><span>Linux</span></div>
+        <div class="tt"><div class="hx" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" loading="lazy" onerror="fb(this)"></div><span>Git</span></div>
+        <div class="tt"><div class="hx" title="GitHub"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" loading="lazy" class="inv" onerror="fb(this)"></div><span>GitHub</span></div>
+      </div><p class="d">Containerizing Medi-Link and SwiftDrop with Docker and Docker Compose, and learning Kubernetes.</p></div>
+      <div class="cslide" data-t="CI/CD and IaC" role="group" aria-label="CI/CD and IaC"><h4>CI/CD and IaC</h4><div class="mono">Pipelines and infrastructure</div><div class="hexes">
+        <div class="tt"><div class="hx" title="GitHub Actions"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" loading="lazy" onerror="fb(this)"></div><span>GitHub Actions</span></div>
+        <div class="tt"><div class="hx" title="CI/CD pipelines"><svg class="i" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></div><span>CI/CD pipelines</span></div>
+        <div class="tt"><div class="hx" title="Azure Pipelines"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azuredevops/azuredevops-original.svg" alt="Azure Pipelines" loading="lazy" onerror="fb(this)"></div><span>Azure Pipelines</span></div>
+        <div class="tt"><div class="hx" title="Terraform"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/terraform/terraform-original.svg" alt="Terraform" loading="lazy" onerror="fb(this)"></div><span>Terraform</span></div>
+      </div><p class="d">GitHub Actions runs 455 tests on every SwiftDrop pull request. Learning Azure Pipelines and Terraform.</p></div>
+      <div class="cslide" data-t="Cloud" role="group" aria-label="Cloud"><h4>Cloud</h4><div class="mono">Cloud platforms</div><div class="hexes">
+        <div class="tt"><div class="hx" title="AWS"><svg class="i" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div><span>AWS</span></div>
+        <div class="tt"><div class="hx" title="Microsoft Azure"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" alt="Microsoft Azure" loading="lazy" onerror="fb(this)"></div><span>Microsoft Azure</span></div>
+      </div><p class="d">Cloud fundamentals through AWS and Microsoft Learn training.</p></div>
+      <div class="cslide" data-t="Languages" role="group" aria-label="Languages"><h4>Languages</h4><div class="mono">Programming and querying</div><div class="hexes">
+        <div class="tt"><div class="hx" title="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy" onerror="fb(this)"></div><span>JavaScript</span></div>
+        <div class="tt"><div class="hx" title="TypeScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" loading="lazy" onerror="fb(this)"></div><span>TypeScript</span></div>
+        <div class="tt"><div class="hx" title="Java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="Java" loading="lazy" onerror="fb(this)"></div><span>Java</span></div>
+        <div class="tt"><div class="hx" title="C#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="C#" loading="lazy" onerror="fb(this)"></div><span>C#</span></div>
+        <div class="tt"><div class="hx" title="C++"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" loading="lazy" onerror="fb(this)"></div><span>C++</span></div>
+        <div class="tt"><div class="hx" title="PHP"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" alt="PHP" loading="lazy" onerror="fb(this)"></div><span>PHP</span></div>
+        <div class="tt"><div class="hx" title="SQL"><svg class="i" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div><span>SQL</span></div>
+      </div><p class="d">The languages I use across web, desktop, game and backend projects.</p></div>
+      <div class="cslide" data-t="Web development" role="group" aria-label="Web development"><h4>Web development</h4><div class="mono">Full-stack web</div><div class="hexes">
+        <div class="tt"><div class="hx" title="React"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" loading="lazy" onerror="fb(this)"></div><span>React</span></div>
+        <div class="tt"><div class="hx" title="Node.js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy" onerror="fb(this)"></div><span>Node.js</span></div>
+        <div class="tt"><div class="hx" title="Express"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" alt="Express" loading="lazy" class="inv" onerror="fb(this)"></div><span>Express</span></div>
+        <div class="tt"><div class="hx" title="Spring Boot"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="Spring Boot" loading="lazy" onerror="fb(this)"></div><span>Spring Boot</span></div>
+        <div class="tt"><div class="hx" title="HTML and CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML and CSS" loading="lazy" onerror="fb(this)"></div><span>HTML and CSS</span></div>
+        <div class="tt"><div class="hx" title="REST APIs"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><span>REST APIs</span></div>
+        <div class="tt"><div class="hx" title="JWT authentication"><svg class="i" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div><span>JWT authentication</span></div>
+        <div class="tt"><div class="hx" title="Google OAuth 2.0"><svg class="i" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><span>Google OAuth 2.0</span></div>
+      </div><p class="d">Full-stack applications with a React frontend and Node.js or Spring Boot backends, secured with JWT and Google OAuth 2.0.</p></div>
+      <div class="cslide" data-t="Databases" role="group" aria-label="Databases"><h4>Databases</h4><div class="mono">Data storage</div><div class="hexes">
+        <div class="tt"><div class="hx" title="MongoDB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" loading="lazy" onerror="fb(this)"></div><span>MongoDB</span></div>
+        <div class="tt"><div class="hx" title="MySQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy" onerror="fb(this)"></div><span>MySQL</span></div>
+        <div class="tt"><div class="hx" title="PostgreSQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy" onerror="fb(this)"></div><span>PostgreSQL</span></div>
+        <div class="tt"><div class="hx" title="SQL Server"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" loading="lazy" onerror="fb(this)"></div><span>SQL Server</span></div>
+        <div class="tt"><div class="hx" title="Flyway"><svg class="i" viewBox="0 0 24 24"><path d="M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7"/><ellipse cx="12" cy="7" rx="8" ry="3"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><span>Flyway migrations</span></div>
+      </div><p class="d">Document and relational databases, with Flyway migrations on the SwiftDrop PostgreSQL database.</p></div>
+      <div class="cslide" data-t="Testing and more" role="group" aria-label="Testing and more"><h4>Testing and more</h4><div class="mono">Testing, desktop and messaging</div><div class="hexes">
+        <div class="tt"><div class="hx" title="JUnit 5"><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><span>JUnit 5</span></div>
+        <div class="tt"><div class="hx" title="Jest"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jest/jest-plain.svg" alt="Jest" loading="lazy" onerror="fb(this)"></div><span>Jest</span></div>
+        <div class="tt"><div class="hx" title="JavaFX"><svg class="i" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div><span>JavaFX</span></div>
+        <div class="tt"><div class="hx" title=".NET"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dot-net/dot-net-original.svg" alt=".NET" loading="lazy" onerror="fb(this)"></div><span>.NET</span></div>
+        <div class="tt"><div class="hx" title="OpenGL"><svg class="i" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div><span>OpenGL</span></div>
+        <div class="tt"><div class="hx" title="RabbitMQ"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" loading="lazy" onerror="fb(this)"></div><span>RabbitMQ</span></div>
+      </div><p class="d">Automated testing with JUnit 5 and Jest, plus the desktop, graphics and messaging tools from my projects.</p></div>
+    </div>
     <button class="cnav cprev" id="cprev" type="button" aria-label="Previous category"><svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="cnav cnext" id="cnext" type="button" aria-label="Next category"><svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
     <div class="cdots" id="cdots"></div>
   </div>
+</section>
+
+<section id="github" hidden>
+  <div class="eyebrow">Open source activity</div>
+  <h3 class="sec">GitHub activity</h3>
+  <div class="gh2"><div class="gbox"><h4>GitHub stats</h4><div id="gst"></div></div><div class="gbox"><h4>Top languages</h4><div id="glang"></div></div></div>
+  <div class="gbox heat"><img src="https://ghchart.rshah.org/0d9488/madushikadilshari0121" alt="GitHub contribution heatmap" loading="lazy" onerror="this.parentNode.remove()"></div>
 </section>
 
 <section id="education">
@@ -488,7 +507,7 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
   <div class="eyebrow">Verified learning</div>
   <h3 class="sec">Certifications and recognition</h3>
   <p class="sec-d">Courses and certificates from LinkedIn Learning, KodeKloud, AWS and Microsoft Learn.</p>
-  <details class="crow" data-cert="devops-containers"><summary><div><span class="lbl">LinkedIn Learning</span><h4>DevOps Foundations: Containers</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed the DevOps Foundations: Containers course on LinkedIn Learning, covering container orchestration, Docker Swarm, Kubernetes and container security.</p><div class="chips" style="margin-top:4px"><span class="chip">CI/CD</span><span class="chip">Kubernetes</span></div><div class="cact"></div></div></details><details class="crow" data-cert="docker"><summary><div><span class="lbl">LinkedIn Learning</span><h4>Docker for Developers</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed the Docker for Developers course on LinkedIn Learning, covering Docker products and containerization fundamentals.</p><div class="chips" style="margin-top:4px"><span class="chip">Docker</span></div><div class="cact"></div></div></details><details class="crow" data-cert="aws"><summary><div><span class="lbl">Amazon Web Services</span><h4>AWS Cloud Practitioner Essentials</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed through AWS Training and Certification in September 2026, covering AWS Cloud concepts, pricing and migration, among other topics.</p><div class="chips" style="margin-top:4px"><span class="chip">Amazon Web Services (AWS)</span><span class="chip">Cloud Computing</span></div><div class="cact"></div></div></details><details class="crow" data-cert="kodekloud-git"><summary><div><span class="lbl">KodeKloud</span><h4>KodeKloud Engineer: Git (Level 1)</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed the Git Level 1 course on KodeKloud Engineer with a 100% score in the final test. Hands-on tasks covered setting up bare repositories, cloning and forking, among others.</p><div class="chips" style="margin-top:4px"><span class="chip">Git</span><span class="chip">Version Control</span></div><div class="cact"></div></div></details><details class="crow" data-cert="microsoft"><summary><div><span class="lbl">Microsoft Learn</span><h4>Azure Fundamentals and DevOps</h4><span class="dt">September 2026 · 19 badges · 2 trophies</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>19 badges and 2 learning path trophies, completed in September 2026. Trophies: AZ-400: Development for Enterprise DevOps, and Introduction to Cloud Infrastructure: Describe cloud concepts.</p><div class="mgroups"><div class="mg"><h5>CI/CD with Azure Pipelines</h5><div class="chips"><span class="chip">Explore Azure Pipelines</span><span class="chip">Manage Azure Pipeline agents and pools</span><span class="chip">Describe pipelines and concurrency</span></div></div><div class="mg"><h5>Source control and collaboration</h5><div class="chips"><span class="chip">Design and implement branch strategies and workflows</span><span class="chip">Collaborate with pull requests in Azure Repos</span><span class="chip">Explore Git hooks</span></div></div><div class="mg"><h5>DevOps practices</h5><div class="chips"><span class="chip">Introduction to DevOps</span><span class="chip">Plan Agile with GitHub Projects and Azure Boards</span><span class="chip">Identify technical debt</span></div></div><div class="mg"><h5>Azure and cloud</h5><div class="chips"><span class="chip">Describe the core architectural components of Azure</span></div></div></div><p class="more">Selected from 19 badges. <a href="https://learn.microsoft.com/en-gb/users/madushikadilshari-0376/">See the other 9 on my profile</a></p><div class="cact"></div></div></details><details class="crow" data-cert="deno-ai"><summary><div><span class="lbl">LinkedIn Learning</span><h4>Build with AI: Data Pipelines and Stream Processing with Deno</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed a hands-on course on building AI-powered data pipelines and stream processing applications using Deno, covering AI software development practices.</p><div class="chips" style="margin-top:4px"><span class="chip">Artificial Intelligence (AI)</span><span class="chip">Deno</span></div><div class="cact"></div></div></details>
+  <details class="crow" data-cert="devops-containers"><summary><div><span class="lbl">LinkedIn Learning</span><h4>DevOps Foundations: Containers</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed the DevOps Foundations: Containers course on LinkedIn Learning, covering container orchestration, Docker Swarm, Kubernetes and container security.</p><div class="chips" style="margin-top:4px"><span class="chip">CI/CD</span><span class="chip">Kubernetes</span></div><div class="cact"></div></div></details><details class="crow" data-cert="docker"><summary><div><span class="lbl">LinkedIn Learning</span><h4>Docker for Developers</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed the Docker for Developers course on LinkedIn Learning, covering Docker products and containerization fundamentals. I applied it by containerizing Medi-Link with multi-stage Dockerfiles and Docker Compose.</p><div class="chips" style="margin-top:4px"><span class="chip">Docker</span></div><div class="cact"></div></div></details><details class="crow" data-cert="aws"><summary><div><span class="lbl">Amazon Web Services</span><h4>AWS Cloud Practitioner Essentials</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed through AWS Training and Certification in September 2026, covering AWS Cloud concepts, pricing and migration, among other topics.</p><div class="chips" style="margin-top:4px"><span class="chip">Amazon Web Services (AWS)</span><span class="chip">Cloud Computing</span></div><div class="cact"></div></div></details><details class="crow" data-cert="kodekloud-git"><summary><div><span class="lbl">KodeKloud</span><h4>KodeKloud Engineer: Git (Level 1)</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed the Git Level 1 course on KodeKloud Engineer with a 100% score in the final test. Hands-on tasks covered setting up bare repositories, cloning and forking, among others.</p><div class="chips" style="margin-top:4px"><span class="chip">Git</span><span class="chip">Version Control</span></div><div class="cact"></div></div></details><details class="crow" data-cert="microsoft"><summary><div><span class="lbl">Microsoft Learn</span><h4>Azure Fundamentals and DevOps</h4><span class="dt">September 2026 · 19 badges · 2 trophies</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>19 badges and 2 learning path trophies, completed in September 2026. Trophies: AZ-400: Development for Enterprise DevOps, and Introduction to Cloud Infrastructure: Describe cloud concepts.</p><div class="mgroups"><div class="mg"><h5>CI/CD with Azure Pipelines</h5><div class="chips"><span class="chip">Explore Azure Pipelines</span><span class="chip">Manage Azure Pipeline agents and pools</span><span class="chip">Describe pipelines and concurrency</span></div></div><div class="mg"><h5>Source control and collaboration</h5><div class="chips"><span class="chip">Design and implement branch strategies and workflows</span><span class="chip">Collaborate with pull requests in Azure Repos</span><span class="chip">Explore Git hooks</span></div></div><div class="mg"><h5>DevOps practices</h5><div class="chips"><span class="chip">Introduction to DevOps</span><span class="chip">Plan Agile with GitHub Projects and Azure Boards</span><span class="chip">Identify technical debt</span></div></div><div class="mg"><h5>Azure and cloud</h5><div class="chips"><span class="chip">Describe the core architectural components of Azure</span></div></div></div><p class="more">Selected from 19 badges. <a href="https://learn.microsoft.com/en-gb/users/madushikadilshari-0376/">See the other 9 on my profile</a></p><div class="cact"></div></div></details><details class="crow" data-cert="deno-ai"><summary><div><span class="lbl">LinkedIn Learning</span><h4>Build with AI: Data Pipelines and Stream Processing with Deno</h4><span class="dt">Issued September 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Completed a hands-on course on building AI-powered data pipelines and stream processing applications using Deno, covering AI software development practices.</p><div class="chips" style="margin-top:4px"><span class="chip">Artificial Intelligence (AI)</span><span class="chip">Deno</span></div><div class="cact"></div></div></details>
   <h4 class="sub2">Awards and recognition</h4>
   <details class="crow"><summary><div><span class="lbl">Leo Club of University of Moratuwa</span><h4>First Runner Up, three times</h4><span class="dt">2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Best Projects for Health and Nutritional Development, for Hope Hugs, Life in Balance and Wellness First.</p></div></details><details class="crow"><summary><div><span class="lbl">INTECS</span><h4>Letter of Appreciation</h4><span class="dt">October 2026</span></div><span class="vb">View details <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="cbody"><p>Recognized for contributions to FIT Future Careers 2026, where I coordinated company participation on career fair day and the inauguration ceremony.</p></div></details>
   <h4 class="sub2">Currently learning</h4>
@@ -499,12 +518,16 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
 <section id="leadership">
   <div class="eyebrow">Beyond the code</div>
   <h3 class="sec">Leadership</h3>
-  <div class="tl">
-    <div class="it"><strong>Main Coordinator, 23rd Batch, FIT EXPO 2026</strong><span>University of Moratuwa</span></div>
-    <div class="it"><strong>Health and Nutritional Development Director</strong><span>Leo Club of University of Moratuwa</span></div>
-    <div class="it"><strong>Event Coordinator, FIT Future Careers</strong><span>University of Moratuwa</span></div>
-    <div class="it"><strong>Design Team, CareerX</strong><span>University of Moratuwa</span></div>
-    <div class="it"><strong>Organizing Committee Member, Road To Legacy 2.0</strong><span>With University of Sri Jayawardenepura and University of Colombo</span></div>
+  <p class="sec-d">Coordinating teams and events alongside my degree.</p>
+  <div class="lg">
+    <div class="lc2"><h4>Faculty of Information Technology</h4><div class="org">University of Moratuwa</div><hr><div class="pos">Position / Contribution</div><ul>
+      <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Main Coordinator, 23rd Batch, FIT EXPO 2026</span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Event Coordinator, FIT Future Careers</span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Design Team, CareerX</span></li></ul></div>
+    <div class="lc2"><h4>Leo Club</h4><div class="org">University of Moratuwa</div><hr><div class="pos">Position / Contribution</div><ul>
+      <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Health and Nutritional Development Director</span></li></ul></div>
+    <div class="lc2"><h4>Road To Legacy 2.0</h4><div class="org">With University of Sri Jayawardenepura and University of Colombo</div><hr><div class="pos">Position / Contribution</div><ul>
+      <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Organizing Committee Member</span></li></ul></div>
   </div>
 </section>
 
@@ -512,18 +535,18 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
   <div class="eyebrow">Contact and connections</div>
   <h3 class="sec">Let’s talk</h3>
   <p>Have an internship, a project or a collaboration in mind? I’d love to hear from you.</p>
-  <div class="avail"><span class="dot"></span><span id="avt">Open for DevOps internship opportunities</span></div>
+  <div class="avail"><span class="dot"></span><span>Open for DevOps internship opportunities</span></div>
   <div class="cgrid">
     <div>
       <div class="cbox">
         <div class="mono" style="color:var(--accent);letter-spacing:.1em">DIRECT EMAIL</div>
         <div class="em">madushikadilshari0121@gmail.com</div>
-        <p style="margin-bottom:16px">Messages from the form open in your email app, addressed to this inbox.</p>
+        <p style="margin-bottom:16px" id="cnote">Messages from the form open in your email app, addressed to this inbox.</p>
         <div class="cta"><button class="btn p" id="copy" type="button"><svg class="i" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> <span>Copy email</span></button><a class="btn" href="mailto:madushikadilshari0121@gmail.com">Open mail <svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
       </div>
       <div class="soc">
-        <a href="https://linkedin.com/in/madushika123"><div class="mono" style="color:var(--accent)">LINKEDIN</div><strong>Madushika Dilshari</strong><div class="mono muted" style="margin-top:4px">linkedin.com/in/madushika123</div></a>
-        <a href="https://github.com/madushikadilshari0121"><div class="mono" style="color:var(--accent)">GITHUB</div><strong>madushikadilshari0121</strong><div class="mono muted" style="margin-top:4px">github.com/madushikadilshari0121</div></a>
+        <a href="https://linkedin.com/in/madushika123" target="_blank" rel="noopener"><div class="mono" style="color:var(--accent)">LINKEDIN</div><strong>Madushika Dilshari</strong><div class="mono muted" style="margin-top:4px">linkedin.com/in/madushika123</div></a>
+        <a href="https://github.com/madushikadilshari0121" target="_blank" rel="noopener"><div class="mono" style="color:var(--accent)">GITHUB</div><strong>madushikadilshari0121</strong><div class="mono muted" style="margin-top:4px">github.com/madushikadilshari0121</div></a>
       </div>
     </div>
     <div class="cbox">
@@ -532,21 +555,22 @@ header.top{top:0;padding-top:10px;padding-bottom:14px;background:linear-gradient
         <label for="fn">Your name</label><input id="fn" required placeholder="e.g. Sarah Perera">
         <label for="fe">Your email</label><input id="fe" type="email" required placeholder="e.g. sarah@example.com">
         <label for="fs">Subject</label><input id="fs" placeholder="e.g. DevOps internship opportunity">
-        <label for="fm">Message</label><textarea id="fm" rows="4" required placeholder="Hi Dilshari, I came across your portfolio and would like to connect regarding…"></textarea>
+        <label for="fm">Message</label><textarea id="fm" rows="4" required placeholder="Hi Madushika, I came across your portfolio and would like to connect regarding…"></textarea>
         <button class="btn p" type="submit" style="margin-top:18px;width:100%;justify-content:center">Send message <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        <p id="fstat" role="status" class="muted" style="margin:12px 0 0;font-size:.9rem"></p>
       </form>
     </div>
   </div>
 </section>
-<footer class="foot"><nav class="fl"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav><div>© 2026 Madushika Dilshari</div></footer>
+<footer class="foot"><nav class="fl"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a></nav><div>© 2026 Madushika Dilshari</div></footer>
 </main>
 <script>
 (function(){
 var r=document.documentElement,el=document.getElementById('t');
-var lines=["building SwiftDrop with a team of ten.","building Medi-Link, a telehealth platform.","working with Docker and Kubernetes.","a Software Engineering undergraduate at Moratuwa."];
+var lines=["containerizing services with Docker.","running GitHub Actions on every pull request.","learning Kubernetes and CI/CD.","earning Azure and DevOps badges on Microsoft Learn.","building SwiftDrop with a team of ten."];
 var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(still){el.textContent=lines[0]}else{
 var li=0,ci=0,del=false;
+if(still){el.textContent=lines[0]}else{
 (function tick(){var s=lines[li];
  if(!del){ci++;el.textContent=s.slice(0,ci);if(ci===s.length){del=true;return setTimeout(tick,1800)}return setTimeout(tick,55)}
  ci--;el.textContent=s.slice(0,ci);if(ci===0){del=false;li=(li+1)%lines.length;return setTimeout(tick,350)}setTimeout(tick,28)})();
@@ -557,16 +581,14 @@ if('IntersectionObserver' in window){
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[e.target.id];if(a)a.classList.add('on')}})},{rootMargin:'-30% 0px -60% 0px'});
  Object.keys(map).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s)});
 }
-var b=document.getElementById('theme');
-b.addEventListener('click',function(){
+document.getElementById('theme').addEventListener('click',function(){
  var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
  r.setAttribute('data-theme',dark?'light':'dark');
 });
-var cs=document.querySelectorAll('.proj,.sk,.ach .card');
+var cs=document.querySelectorAll('.proj');
 if('IntersectionObserver' in window&&!still){cs.forEach(function(c){c.classList.add('rv')});
  var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var c=e.target;c.classList.add('in');ro.unobserve(c);setTimeout(function(){c.classList.remove('rv','in')},800)}})},{threshold:.1});
  cs.forEach(function(c){ro.observe(c)});}
-
 
 var iex=['png','jpg','jpeg','webp'],vex=['mp4','webm'];
 function ldi(u){return new Promise(function(r){var i=new Image();i.onload=function(){r(u)};i.onerror=function(){r(null)};i.src=u})}
@@ -609,20 +631,29 @@ document.querySelectorAll('.shot[data-slug]').forEach(function(box){
   card.addEventListener('mouseleave',function(){if(!isV(cur))play()});
   if('IntersectionObserver' in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)play();else stop()},{threshold:.35}).observe(box)}else{vis=true;play()}
  })});
-document.querySelectorAll('[data-lb]').forEach(function(a){var u=a.getAttribute('href');
- ldi(u).then(function(ok){if(!ok){a.remove();return}
-  a.addEventListener('click',function(e){e.preventDefault();var d=document.getElementById('lb');d.querySelector('img').src=u;if(d.showModal)d.showModal()})})});
 var lb=document.getElementById('lb');if(lb){lb.addEventListener('click',function(){lb.close()})}
-var fb=document.querySelectorAll('.tab[data-f]');
-fb.forEach(function(t){t.addEventListener('click',function(){fb.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false')});document.querySelectorAll('.ei').forEach(function(e){e.classList.toggle('hide',t.dataset.f!=='all'&&e.dataset.t!==t.dataset.f)})})});
+var fb2=document.querySelectorAll('.tab[data-f]');
+fb2.forEach(function(t){t.addEventListener('click',function(){fb2.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false')});document.querySelectorAll('.ei[data-t]').forEach(function(e){e.classList.toggle('hide',t.dataset.f!=='all'&&e.dataset.t!==t.dataset.f)})})});
 var cp=document.getElementById('copy');
 if(cp){cp.addEventListener('click',function(){var m='madushikadilshari0121@gmail.com',lab=cp.querySelector('span');
  function done(){lab.textContent='Copied!';setTimeout(function(){lab.textContent='Copy email'},1800)}
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m).then(done,function(){window.location.href='mailto:'+m})}else{window.location.href='mailto:'+m}})}
+
+/* Contact form: paste a Formspree URL (e.g. 'https://formspree.io/f/abcdwxyz') to send directly.
+   Left empty, the form opens the visitor's email app instead. */
+var FORM_ENDPOINT='';
 var cf=document.getElementById('cf');
-if(cf){cf.addEventListener('submit',function(e){e.preventDefault();
- var n=document.getElementById('fn').value,em=document.getElementById('fe').value,sb=document.getElementById('fs').value||'Portfolio enquiry',ms=document.getElementById('fm').value;
- window.location.href='mailto:madushikadilshari0121@gmail.com?subject='+encodeURIComponent(sb)+'&body='+encodeURIComponent(ms+'\n\n'+n+' ('+em+')')})}
+if(cf){
+ if(FORM_ENDPOINT){var cn=document.getElementById('cnote');if(cn)cn.textContent='Use the form below or write to this inbox directly.'}
+ cf.addEventListener('submit',function(e){e.preventDefault();
+  var n=document.getElementById('fn').value,em=document.getElementById('fe').value,sb=document.getElementById('fs').value||'Portfolio enquiry',ms=document.getElementById('fm').value,st=document.getElementById('fstat');
+  function viaMail(){window.location.href='mailto:madushikadilshari0121@gmail.com?subject='+encodeURIComponent(sb)+'&body='+encodeURIComponent(ms+'\n\n'+n+' ('+em+')')}
+  if(!FORM_ENDPOINT){return viaMail()}
+  st.textContent='Sending…';
+  fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:n,email:em,subject:sb,message:ms})})
+   .then(function(r){if(!r.ok)throw 0;st.textContent='Thanks! Your message was sent.';cf.reset()})
+   .catch(function(){st.textContent='Could not send. Opening your email app instead.';viaMail()})})}
+
 (function(){var st=document.getElementById('cstage');if(!st)return;
  var sl=[].slice.call(st.querySelectorAll('.cslide')),tbs=[].slice.call(document.querySelectorAll('.tab[data-c]')),dots=document.getElementById('cdots'),n=sl.length,cur=0;
  sl.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show '+x.dataset.t);b.addEventListener('click',function(){go(i)});dots.appendChild(b)});
@@ -638,7 +669,8 @@ if(cf){cf.addEventListener('submit',function(e){e.preventDefault();
  st.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){go(cur-1);e.preventDefault()}else if(e.key==='ArrowRight'){go(cur+1);e.preventDefault()}});
  var x0=null;st.addEventListener('pointerdown',function(e){x0=e.clientX});
  st.addEventListener('pointerup',function(e){if(x0===null)return;var dx=e.clientX-x0;x0=null;if(Math.abs(dx)>50)go(cur+(dx<0?1:-1))});
- render();window.techGo=go})();
+ render()})();
+
 (function(){var C=window.PORTFOLIO_CERTS||{};
  function openLb(u){var d=document.getElementById('lb');if(!d)return;d.querySelector('img').src=u;if(d.showModal)d.showModal()}
  var X='<svg class="i" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>';
@@ -648,33 +680,29 @@ if(cf){cf.addEventListener('submit',function(e){e.preventDefault();
   if(c.url){var a=document.createElement('a');a.className='btn';a.href=c.url;a.target='_blank';a.rel='noopener';a.innerHTML=(c.label||'Verify credential')+' '+X;box.appendChild(a)}
   if(c.id){var i=document.createElement('span');i.className='cid';i.textContent='Credential ID: '+c.id;box.appendChild(i)}
  })})();
-var CVC=window.PORTFOLIO_CV||{};
-var CVD={devops:'Dilshari-CV-DevOps.pdf',fs:'Dilshari-CV-FullStack.pdf'};
-var CVN={devops:'Madushika-Dilshari-DevOps-CV.pdf',fs:'Madushika-Dilshari-SE-CV.pdf'};
-var cvb=document.getElementById('cvbtn'),cvl=document.getElementById('cvdl');
-function setCV(k){var f=CVC[k]||CVD[k];cvb.href=f;cvl.href=f;cvl.setAttribute('download',CVN[k]);
- cvb.classList.remove('off');cvl.classList.remove('off');
- if(/^https?:/.test(location.protocol)){fetch(f,{method:'HEAD'}).then(function(r){if(!r.ok){cvb.classList.add('off');cvl.classList.add('off')}}).catch(function(){})}}
-var ROLES={
- devops:{bs:'DevOps-minded developer',rl:'Information Technology undergraduate at the University of Moratuwa, building towards DevOps.',
-  hp:'I’m seeking a DevOps internship. I containerize applications with Docker and I’m learning Kubernetes, CI/CD with Azure Pipelines and Terraform. I understand the software I ship because I build it too, full-stack, with React, Node.js and Spring Boot.',
-  typed:['containerizing services with Docker.','learning Kubernetes and CI/CD.','earning Azure and DevOps badges on Microsoft Learn.','building SwiftDrop with a team of ten.'],
-  avail:'Open for DevOps internship opportunities',tech:0,cv:'devops'},
- fs:{bs:'Full-stack developer',rl:'Information Technology undergraduate at the University of Moratuwa, building full-stack web applications.',
-  hp:'I build full-stack web applications with React, Node.js and Spring Boot, from secure JWT authentication and REST APIs to the interface people use, backed by MongoDB, PostgreSQL and MySQL. I also containerize my projects with Docker.',
-  typed:['building SwiftDrop with React and Spring Boot.','building Medi-Link, a telehealth platform.','securing apps with JWT and Google OAuth 2.0.','designing REST APIs with Node.js and Spring Boot.'],
-  avail:'Open for full-stack developer opportunities',tech:4,cv:'fs'}};
-var role='devops';
-function setRole(k,fromUser){var R=ROLES[k];if(!R)return;role=k;
- document.getElementById('bs').textContent=R.bs;document.getElementById('rl').textContent=R.rl;document.getElementById('hp').textContent=R.hp;document.getElementById('avt').textContent=R.avail;
- lines=R.typed;li=0;ci=0;del=false;if(still)el.textContent=lines[0];
- document.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k?'true':'false')});
- setCV(R.cv);
- if(fromUser&&window.techGo)window.techGo(R.tech);
- try{localStorage.setItem('pf-role',k)}catch(e){}}
-document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){setRole(b.dataset.r,true)})});
-var saved=null;try{saved=localStorage.getItem('pf-role')}catch(e){}
-setRole(saved&&ROLES[saved]?saved:'devops',false);
+
+/* GitHub activity (live from the public GitHub API) and "+N more" project tags */
+(function(){
+var U='madushikadilshari0121',sec=document.getElementById('github');
+function row(l,v){return '<div class="gst"><span>'+l+'</span><b>'+v+'</b></div>'}
+Promise.all([fetch('https://api.github.com/users/'+U).then(function(r){return r.json()}),fetch('https://api.github.com/users/'+U+'/repos?per_page=100').then(function(r){return r.json()})]).then(function(d){
+ var u=d[0],rp=d[1];if(!Array.isArray(rp)||u.public_repos===undefined)throw 0;
+ var stars=0,lang={},tot=0;rp.forEach(function(x){stars+=x.stargazers_count;if(x.language&&!x.fork){lang[x.language]=(lang[x.language]||0)+1;tot++}});
+ document.getElementById('gst').innerHTML=row('Public repositories',u.public_repos)+row('Followers',u.followers)+row('Stars earned',stars)+row('On GitHub since',new Date(u.created_at).getFullYear());
+ var top=Object.keys(lang).sort(function(a,b){return lang[b]-lang[a]}).slice(0,6);
+ document.getElementById('glang').innerHTML=top.map(function(k){var p=Math.round(lang[k]/tot*100);return '<div class="lrow"><div><span>'+k+'</span><span>'+p+'%</span></div><div class="lbar"><i style="width:'+p+'%"></i></div></div>'}).join('')||'<p>No public repositories yet.</p>';
+ sec.hidden=false;
+}).catch(function(){});
+document.querySelectorAll('.proj .tags').forEach(function(t){var tg=[].slice.call(t.querySelectorAll('.tag'));if(tg.length<=5)return;
+ tg.slice(4).forEach(function(x){x.classList.add('xtra')});
+ var b=document.createElement('button');b.type='button';b.className='tag';b.textContent='+'+(tg.length-4)+' more';
+ b.addEventListener('click',function(){var o=t.classList.toggle('open');b.textContent=o?'Show less':'+'+(tg.length-4)+' more'});t.appendChild(b)});
+})();
+
+/* CV button: uses PORTFOLIO_CV.devops from media.js if set, and greys out if the PDF is missing */
+(function(){var C=window.PORTFOLIO_CV||{},f=C.devops||'Dilshari-CV-DevOps.pdf',b=document.getElementById('cvbtn'),d=document.getElementById('cvdl');
+ b.href=f;d.href=f;
+ if(/^https?:/.test(location.protocol)){fetch(f,{method:'HEAD'}).then(function(r){if(!r.ok){b.classList.add('off');d.classList.add('off')}}).catch(function(){})}})();
 })();
 </script>
 <dialog id="lb" aria-label="Certificate preview"><img alt="Certificate"></dialog>

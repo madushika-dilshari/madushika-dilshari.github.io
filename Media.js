@@ -8,6 +8,7 @@ window.PORTFOLIO_MEDIA = {
   'swiftdrop': [
     'images/2.png'
   ],
+  
   'city-explorer': [
     'images/City%20Explore/Screen%20Recording%202026-06-13%20110717.mp4'
   ],
@@ -16,8 +17,20 @@ window.PORTFOLIO_MEDIA = {
     'images/Student%20management%20system/1789053820559.jpg',
     'images/Student%20management%20system/1789053820473.jpg'
   ],
-  'sarasavi-library': [
+    'sarasavi-library': [
     'images/Library%20management%20system/Screen%20Recording%202026-09-12%20122215.mp4'
+  ],
+    'quizbattle': [
+    'images/QuizBattle/quizbattle-2.png',
+    'images/QuizBattle/quizbattle-3.png',
+    'images/QuizBattle/quizbattle-1.png',
+    'images/QuizBattle/quizbattle-4.png'
+  ],
+
+    'inquiry-management': [
+    'images/Inquiry%20Management%20System/Screen%20Recording%202026-12-12%20145620.mp4',
+    'images/Inquiry%20Management%20System/inquiry-management-2.png',
+    'images/Inquiry%20Management%20System/inquiry-management-1.png'
   ]
 };
 
