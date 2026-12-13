@@ -1,15 +1,20 @@
-# Portfolio
+# Madushika Dilshari | Portfolio
 
-Static portfolio site (index.html + images/). Open index.html in VS Code with the Live Server extension to preview.
+🌐 **Live site:** [madushika-dilshari.github.io](https://madushika-dilshari.github.io)
 
-## Publish on GitHub Pages
-1. Create a repo named `madushikadilshari0121.github.io` (public) on GitHub.
-2. In this folder run:
-   git init
-   git add .
-   git commit -m "Add portfolio"
-   git branch -M main
-   git remote add origin https://github.com/madushikadilshari0121/madushikadilshari0121.github.io.git
-   git push -u origin main
-3. GitHub repo > Settings > Pages > Source: Deploy from a branch > main / (root) > Save.
-4. Your site appears at https://madushikadilshari0121.github.io in a minute or two.
+Personal portfolio website showcasing my projects, skills, and experience as a Software Engineering undergraduate at the University of Moratuwa.
+
+## Built With
+- HTML, CSS, JavaScript
+- Hosted on GitHub Pages
+
+## Run Locally
+1. Clone the repo
+   ```bash
+   git clone https://github.com/madushika-dilshari/madushika-dilshari.github.io.git
+   ```
+2. Open `index.html` in VS Code with the **Live Server** extension
+
+## Contact
+- LinkedIn: [linkedin.com/in/madushika123](https://linkedin.com/in/madushika123)
+- Email: madushikadilshari0121@gmail.com
