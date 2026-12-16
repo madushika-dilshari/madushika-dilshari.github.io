@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Madushika Dilshari | DevOps-minded Developer</title>
+<meta name="theme-color" content="#08101c">
 <meta name="description" content="Madushika Dilshari, IT undergraduate at the University of Moratuwa seeking a DevOps internship. Docker, GitHub Actions, Kubernetes and CI/CD, backed by full-stack projects.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <style>
@@ -277,6 +278,54 @@ main{padding:28px 20px 60px}
 .grid{grid-template-columns:1fr}
 .elogo{position:static;display:block;width:56px;height:56px;margin:0 0 12px}
 .ei:has(.elogo) h4,.ei:has(.elogo) .org,.ei:has(.elogo)>p{padding-left:0}
+}
+/* ---- Mobile polish ---- */
+html,body{overflow-x:hidden}
+@media (max-width:900px){
+  .bar{padding:8px 16px}
+  .ib,.cnav{min-width:44px;min-height:44px}
+  nav{scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-right:-20px;padding-right:20px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none}
+}
+@media (max-width:700px){
+  section{margin-bottom:48px}
+  .sec{margin-bottom:16px}
+  main{padding:20px 16px 48px}
+  .hero{padding-bottom:40px}
+  .hero h2{font-size:clamp(2.2rem,11vw,3rem)}
+  .roleln{font-size:1.05rem}
+  .cta{gap:10px}
+  .cta .btn{padding:12px 16px}
+  .pipe{padding:14px 14px 4px}
+  .etl{padding-left:20px}
+  .etl::before{left:5px}
+  .ei{padding:18px 16px}
+  .ei::before{left:-21px;top:24px;width:10px;height:10px}
+  .ei h4{font-size:1.15rem}
+  .ei .chips{grid-template-columns:1fr}
+  .cslide{padding:24px 14px 22px}
+  .cslide h4{font-size:1.4rem}
+  .hexes{gap:14px 8px}
+  .cwrap{padding-bottom:50px}
+  .cgrid2 .crow h4{min-height:0}
+  .cgrid2 .crow summary{padding:18px}
+  .cbody{padding:16px 18px 20px}
+  .lc2,.cbox{padding:20px}
+  .em{font-size:1.1rem}
+  .btn{font-size:.9rem}
+  .foot{flex-direction:column;align-items:flex-start}
+  .fl{gap:10px 14px}
+  .proj .body{padding:18px 18px 20px}
+}
+@media (max-width:420px){
+  .nm{font-size:.88rem}
+  .logo{width:38px;height:38px}
+  .hx{width:76px;height:68px}
+  .tt{width:84px}
+  .hx img{width:32px;height:32px}
 }
 </style>
 <script>var pfa=["images/photo.jpeg","images/photo.png","images/photo.webp","images/photo.JPG","images/photo.PNG"];function fb(im){var b=document.createElement("b");b.textContent=(im.alt||"?").slice(0,2);im.replaceWith(b)}function pf(im){var i=+(im.dataset.i||0);if(i<pfa.length){im.dataset.i=i+1;im.src=pfa[i]}else{im.remove()}}</script>
