@@ -29,7 +29,6 @@ window.PORTFOLIO_MEDIA = {
   ]
 };
 
-// Certificates and awards. For each one you can set:
 //   image: the certificate picture (you can leave off .png/.jpg and the page finds it) (shown in a popup when someone clicks "View certificate")
 //   url:   the public link where anyone can verify it (shown as "Verify credential")
 //   label: optional button text for the link (default: Verify credential)
