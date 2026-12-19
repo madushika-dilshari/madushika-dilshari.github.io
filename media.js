@@ -4,9 +4,6 @@ window.PORTFOLIO_MEDIA = {
   ],
   'swiftdrop': [
     'images/2.png'
-    // To also show the two diagrams, remove the // from the next two lines and add a comma after 'images/2.png':
-    // 'images/swiftdrop-architecture.svg',
-    // 'images/swiftdrop-ci.svg'
   ],
   'inquiry-management': [
     'images/Inquiry%20Management%20System/Screen%20Recording%202026-12-12%20145620.mp4',
