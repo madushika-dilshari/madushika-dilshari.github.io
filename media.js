@@ -1,6 +1,3 @@
-// Project screenshots and videos, and certificate links. This is the only file you need to edit.
-// Paths are relative to index.html: use "/" (not "\"), and write spaces as %20.
-// Folder and file names must match exactly (GitHub Pages is case-sensitive).
 window.PORTFOLIO_MEDIA = {
   'medi-link': [
     'images/MediLink/Screen%20Recording%202026-09-12%20224844.mp4'
