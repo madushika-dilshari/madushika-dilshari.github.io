@@ -42,13 +42,12 @@ window.PORTFOLIO_CERTS = {
   'microsoft':         { image: '', url: 'https://learn.microsoft.com/en-gb/users/madushikadilshari-0376/', label: 'View my profile', id: '' },
   'deno-ai':           { image: 'images/certifications/1790412374595', url: 'https://www.linkedin.com/learning/certificates/b22d64233f7855149260597324b4f13dfedd0945f637c349815480d9aa5ac8d6', id: '' },
 
-   // Awards (letters)
+   //  (letters)
   'award-intecs':      { image: 'images/PORTFOLIO_CERTS/award-intecs.jpg', url: '', id: '' },
   'award-careerx':     { image: 'images/PORTFOLIO_CERTS/award-careerx.jpg', url: '', id: '' },
   'award-leo':         { image: 'images/PORTFOLIO_CERTS/award-leo.jpg', url: '', id: '' }
 };
 
-// CV file (used by the "View my CV" and download buttons). Use "/" and write spaces as %20.
 window.PORTFOLIO_CV = {
   devops: 'images/CV/Madushika%20Dilshari%20DevOps%20CV.pdf'
 };
